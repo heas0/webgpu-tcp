@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" font-family="Segoe UI,Arial,sans-serif">
+<title>Задержка обработки HP и пропускная способность LP</title>
+<rect width="1200" height="628" fill="white"/>
+<text x="42" y="56" font-size="34" fill="#102942" font-weight="700" text-anchor="start">Mipmap на GTX 1650</text>
+<text x="42" y="91" font-size="20" fill="#485F75" font-weight="400" text-anchor="start">Два одновременных клиента   ·   60 секунд на режим   ·   один уровень уменьшения</text>
+<text x="42" y="160" font-size="19" fill="#102942" font-weight="600" text-anchor="start">Режим</text>
+<text x="195" y="138" font-size="21" fill="#102942" font-weight="600" text-anchor="start">HP  /  Задержка изображения, мс</text>
+<text x="815" y="138" font-size="21" fill="#102942" font-weight="600" text-anchor="start">LP  /  Изображений в секунду</text>
+<circle cx="202" cy="167" r="6" fill="#0A6A79"/>
+<text x="216" y="173" font-size="16" fill="#485F75" font-weight="600" text-anchor="start">P50</text>
+<circle cx="294" cy="167" r="6" fill="#178295"/>
+<text x="308" y="173" font-size="16" fill="#485F75" font-weight="600" text-anchor="start">P95</text>
+<circle cx="386" cy="167" r="6" fill="#B04A12"/>
+<text x="400" y="173" font-size="16" fill="#485F75" font-weight="600" text-anchor="start">P99</text>
+<text x="815" y="173" font-size="16" fill="#485F75" font-weight="400" text-anchor="start">Завершено за время замера</text>
+<rect x="28" y="225" width="1144" height="64" rx="5" fill="#F4F7FA"/>
+<rect x="28" y="353" width="1144" height="64" rx="5" fill="#F4F7FA"/>
+<rect x="28" y="481" width="1144" height="64" rx="5" fill="#F4F7FA"/>
+<rect x="195" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="195" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">0</text>
+<rect x="259.375" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="259.375" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">5</text>
+<rect x="323.75" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="323.75" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">10</text>
+<rect x="388.125" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="388.125" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">15</text>
+<rect x="452.5" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="452.5" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">20</text>
+<rect x="516.875" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="516.875" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">25</text>
+<rect x="581.25" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="581.25" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">30</text>
+<rect x="645.625" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="645.625" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">35</text>
+<rect x="710" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="710" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">40</text>
+<rect x="815" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="815" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">0</text>
+<rect x="856.6666666666666" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="856.6666666666666" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">1</text>
+<rect x="898.3333333333334" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="898.3333333333334" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">2</text>
+<rect x="940" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="940" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">3</text>
+<rect x="981.6666666666666" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="981.6666666666666" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">4</text>
+<rect x="1023.3333333333334" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="1023.3333333333334" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">5</text>
+<rect x="1065" y="225" width="1" height="320" rx="0" fill="#D9E3EB"/>
+<text x="1065" y="212" font-size="15" fill="#485F75" font-weight="400" text-anchor="middle">6</text>
+<text x="42" y="264" font-size="20" fill="#102942" font-weight="600" text-anchor="start">FIFO</text>
+<rect x="300.047125" y="255" width="255.246875" height="4" rx="2" fill="#A4BCC7"/>
+<circle cx="300.047125" cy="257" r="6" fill="#0A6A79"/>
+<circle cx="455.525625" cy="257" r="6" fill="#178295"/>
+<circle cx="555.294" cy="257" r="8" fill="#B04A12"/>
+<text x="570.294" y="263" font-size="17" fill="#B04A12" font-weight="700" text-anchor="start">27,98</text>
+<rect x="815" y="248" width="215.2777777777778" height="18" rx="3" fill="#315D99"/>
+<text x="1042.2777777777778" y="263" font-size="18" fill="#315D99" font-weight="700" text-anchor="start">5,17</text>
+<text x="42" y="328" font-size="20" fill="#102942" font-weight="600" text-anchor="start">HP/LP без K</text>
+<rect x="281.623" y="319" width="365.5598750000001" height="4" rx="2" fill="#A4BCC7"/>
+<circle cx="281.623" cy="321" r="6" fill="#0A6A79"/>
+<circle cx="465.20762499999995" cy="321" r="6" fill="#178295"/>
+<circle cx="647.1828750000001" cy="321" r="8" fill="#B04A12"/>
+<text x="662.1828750000001" y="327" font-size="17" fill="#B04A12" font-weight="700" text-anchor="start">35,12</text>
+<rect x="815" y="312" width="225.69444444444446" height="18" rx="3" fill="#315D99"/>
+<text x="1052.6944444444443" y="327" font-size="18" fill="#315D99" font-weight="700" text-anchor="start">5,42</text>
+<text x="42" y="392" font-size="20" fill="#102942" font-weight="600" text-anchor="start">K = 1</text>
+<rect x="290.14625" y="383" width="233.86149999999998" height="4" rx="2" fill="#A4BCC7"/>
+<circle cx="290.14625" cy="385" r="6" fill="#0A6A79"/>
+<circle cx="417.87912500000004" cy="385" r="6" fill="#178295"/>
+<circle cx="524.00775" cy="385" r="8" fill="#B04A12"/>
+<text x="539.00775" y="391" font-size="17" fill="#B04A12" font-weight="700" text-anchor="start">25,55</text>
+<rect x="815" y="376" width="237.5" height="18" rx="3" fill="#315D99"/>
+<text x="1064.5" y="391" font-size="18" fill="#315D99" font-weight="700" text-anchor="start">5,70</text>
+<text x="42" y="456" font-size="20" fill="#102942" font-weight="600" text-anchor="start">K = 2</text>
+<rect x="277.73474999999996" y="447" width="260.62862500000006" height="4" rx="2" fill="#A4BCC7"/>
+<circle cx="277.73474999999996" cy="449" r="6" fill="#0A6A79"/>
+<circle cx="415.03375" cy="449" r="6" fill="#178295"/>
+<circle cx="538.363375" cy="449" r="8" fill="#B04A12"/>
+<text x="553.363375" y="455" font-size="17" fill="#B04A12" font-weight="700" text-anchor="start">26,67</text>
+<rect x="815" y="440" width="223.6111111111111" height="18" rx="3" fill="#315D99"/>
+<text x="1050.611111111111" y="455" font-size="18" fill="#315D99" font-weight="700" text-anchor="start">5,37</text>
+<text x="42" y="520" font-size="20" fill="#102942" font-weight="600" text-anchor="start">K = 4</text>
+<rect x="298.18025" y="511" width="285.219875" height="4" rx="2" fill="#A4BCC7"/>
+<circle cx="298.18025" cy="513" r="6" fill="#0A6A79"/>
+<circle cx="453.87762499999997" cy="513" r="6" fill="#178295"/>
+<circle cx="583.400125" cy="513" r="8" fill="#B04A12"/>
+<text x="598.400125" y="519" font-size="17" fill="#B04A12" font-weight="700" text-anchor="start">30,17</text>
+<rect x="815" y="504" width="206.25" height="18" rx="3" fill="#315D99"/>
+<text x="1033.25" y="519" font-size="18" fill="#315D99" font-weight="700" text-anchor="start">4,95</text>
+<text x="42" y="593" font-size="18" fill="#485F75" font-weight="400" text-anchor="start">HP  512 × 512 каждые 50 мс     /     LP  4096 × 4096 непрерывно, до 16 запросов без ответа</text>
+</svg>

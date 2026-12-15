@@ -1,0 +1,5 @@
+NVIDIA GeForce GTX 1650 (Vulkan, 610.88, timestamps=true)
+input=results/mipmap-gtx1650/source.png
+seconds=30 order=4,2,1,unlimited,fifo
+hp=512x512 interval_ms=50 lp=4096x4096 window=16 warmup_tasks=12
+filter=gaussian hp_radius=2 lp_radius=2 sigma=radius/3 halo=32 tile=416
